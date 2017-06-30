@@ -6,6 +6,8 @@ Un passeport pour circuler entre des tiers-lieux, makerspaces, hackerspaces, fab
 
 ![hackpass](https://cdn-shop.adafruit.com/970x728/769-03.jpg)
 
+![](https://github.com/InnovMetierEtat/passeport/raw/master/Capture%20du%202017-06-30%2015-26-21.png)
+
 * Procèdure de validation du passeport et de son porteur dans les établissements
 
 Références:
