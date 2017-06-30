@@ -7,3 +7,9 @@ Un passeport pour circuler entre des tiers-lieux, makerspaces, hackerspaces, fab
 ![hackpass](https://cdn-shop.adafruit.com/970x728/769-03.jpg)
 
 * Procèdure de validation du passeport et de son porteur dans les établissements
+
+Références:
+* https://hackaday.com/2015/05/22/how-to-making-a-hackerspace-passport-stamp/
+* https://www.noisebridge.net/wiki/Passport
+* https://www.logre.eu/wiki/Passeports_de_membre
+* http://wiki.lesfabriquesduponant.net/index.php?title=Passeport_fablab
